@@ -26,7 +26,7 @@
 
 | โปรเจกต์ | รายละเอียด | ลิงก์ |
 | :--- | :--- | :--- |
-| **[School Bright Excel Paste](https://github.com/BrightestTV/schoolbright-excel-paste)** | วางคะแนนจาก Excel ลงระบบกรอกคะแนนได้ในครั้งเดียว (รองรับ Chrome Extension & Safari) ข้ามแถวเด็กที่ลาออกอัตโนมัติ มีปุ่มหยุด (`Esc`) | [Chrome Web Store](https://chromewebstore.google.com/detail/npahknelblcilangonedjcefjdcfcdpk) · [วิธีใช้งาน](https://brightesttv.github.io/schoolbright-excel-paste/) |
+| **[School Bright Excel Paste](https://github.com/BrightestTV/schoolbright-excel-paste)** | ส่วนขยาย Chrome ฟรี วางคะแนนจาก Excel ลงระบบกรอกคะแนนได้ในครั้งเดียว ข้ามแถวเด็กที่ลาออกอัตโนมัติ มีปุ่มหยุด (`Esc`) | [Chrome Web Store](https://chromewebstore.google.com/detail/npahknelblcilangonedjcefjdcfcdpk) · [หน้าเว็บ](https://brightesttv.github.io/schoolbright-excel-paste/) |
 | **[brightesttv.github.io](https://github.com/BrightestTV/BrightestTV.github.io)** | เว็บไซต์หลักรวมเครื่องมือและโปรเจกต์เพื่อการศึกษา | [เปิดเว็บไซต์](https://brightesttv.github.io/) |
 
 ---
