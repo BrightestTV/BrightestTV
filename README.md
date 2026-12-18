@@ -6,8 +6,8 @@
   <a href="https://brightesttv.github.io/">
     <img src="https://img.shields.io/badge/Website-brightesttv.github.io-EA580C?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
-  <a href="https://brightesttv.github.io/schoolbright-excel-paste/">
-    <img src="https://img.shields.io/badge/Project-School%20Bright%20Excel%20Paste-16A34A?style=flat-square&logo=microsoftexcel&logoColor=white" alt="School Bright Excel Paste" />
+  <a href="https://chromewebstore.google.com/detail/npahknelblcilangonedjcefjdcfcdpk">
+    <img src="https://img.shields.io/badge/Chrome%20Web%20Store-School%20Bright%20Excel%20Paste-16A34A?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Web Store" />
   </a>
   <a href="mailto:bherahit.ki@ku.th">
     <img src="https://img.shields.io/badge/Email-bherahit.ki%40ku.th-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
@@ -26,7 +26,7 @@
 
 | โปรเจกต์ | รายละเอียด | ลิงก์ |
 | :--- | :--- | :--- |
-| **[School Bright Excel Paste](https://github.com/BrightestTV/schoolbright-excel-paste)** | วางคะแนนจาก Excel ลงระบบกรอกคะแนนได้ในครั้งเดียว (รองรับ Chrome Extension & Safari) ข้ามแถวเด็กที่ลาออกอัตโนมัติ มีปุ่มหยุด (`Esc`) | [วิธีใช้งาน](https://brightesttv.github.io/schoolbright-excel-paste/) |
+| **[School Bright Excel Paste](https://github.com/BrightestTV/schoolbright-excel-paste)** | วางคะแนนจาก Excel ลงระบบกรอกคะแนนได้ในครั้งเดียว (รองรับ Chrome Extension & Safari) ข้ามแถวเด็กที่ลาออกอัตโนมัติ มีปุ่มหยุด (`Esc`) | [Chrome Web Store](https://chromewebstore.google.com/detail/npahknelblcilangonedjcefjdcfcdpk) · [วิธีใช้งาน](https://brightesttv.github.io/schoolbright-excel-paste/) |
 | **[brightesttv.github.io](https://github.com/BrightestTV/BrightestTV.github.io)** | เว็บไซต์หลักรวมเครื่องมือและโปรเจกต์เพื่อการศึกษา | [เปิดเว็บไซต์](https://brightesttv.github.io/) |
 
 ---
