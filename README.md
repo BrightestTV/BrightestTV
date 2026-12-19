@@ -26,7 +26,7 @@
 
 | โปรเจกต์ | รายละเอียด | ลิงก์ |
 | :--- | :--- | :--- |
-| **[School Bright AutoHelp](https://github.com/BrightestTV/schoolbright-excel-paste)** | ตัวช่วยวางคะแนนอัตโนมัติจาก Excel บน Chrome ข้ามแถวเด็กที่ลาออกอัตโนมัติ มีปุ่มหยุด (`Esc`) | [Chrome Web Store](https://chromewebstore.google.com/detail/npahknelblcilangonedjcefjdcfcdpk) · [หน้าเว็บ](https://brightesttv.github.io/schoolbright-excel-paste/) |
+| **[School Bright AutoHelp](https://github.com/BrightestTV/schoolbright-autohelp)** | ตัวช่วยวางคะแนนอัตโนมัติจาก Excel บน Chrome ข้ามแถวเด็กที่ลาออกอัตโนมัติ มีปุ่มหยุด (`Esc`) | [Chrome Web Store](https://chromewebstore.google.com/detail/npahknelblcilangonedjcefjdcfcdpk) · [หน้าเว็บ](https://brightesttv.github.io/schoolbright-autohelp/) |
 | **[brightesttv.github.io](https://github.com/BrightestTV/BrightestTV.github.io)** | เว็บไซต์หลักรวมเครื่องมือและโปรเจกต์เพื่อการศึกษา | [เปิดเว็บไซต์](https://brightesttv.github.io/) |
 
 ---
