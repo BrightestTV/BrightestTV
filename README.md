@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Peeraphit Kiatsiri — Education & Productivity Tools" width="100%" />
+  <img src="./banner.png" alt="Bherabhit Kiattisiri — Education & Productivity Tools" width="100%" />
 </p>
 
 <p align="center">
